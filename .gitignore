@@ -1,0 +1,15 @@
+# Entornos
+env/
+.conda/
+__pycache__/
+
+# Bases de datos
+*.db
+
+# Datos
+data/raw/
+data/processed/
+
+# Jupyter
+.ipynb_checkpoints/
+
